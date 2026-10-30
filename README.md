@@ -13,9 +13,10 @@
    [|( o.o )|]        role    software engineer
       > ^ <           langs   python, go, typescript, c++
      /     \          web     django, fastapi, flask, graphql
-    /  | |  \         data    postgres, redis, mongodb, elasticsearch
+    /  | |  \         data    postgres, redis, mongodb, elasticsearch, clickhouse
    ( _/   \__)        queues  rabbitmq, celery
     \ __ __ / ~       infra   docker, kubernetes, aws, gcp, github actions
+                      other   flutter, react native, react, vue
                       afk     music, drawing, cycling, hiking
 ```
 
