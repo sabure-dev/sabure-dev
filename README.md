@@ -14,10 +14,10 @@
       > ^ <           langs   python, go, typescript, c++
      /     \          web     django, fastapi, flask, graphql
     /  | |  \         data    postgres, redis, mongodb, elasticsearch, clickhouse
-   ( _/   \__)        queues  rabbitmq, celery
-    \ __ __ / ~       infra   docker, kubernetes, aws, gcp, github actions
-                      other   flutter, react native, react, vue
-                      afk     music, drawing, cycling, hiking
+   ( _/   \__)        queues  rabbitmq, celery                    ╱|、
+    \ __ __ / ~       infra   docker, kubernetes, aws, gcp       (˚ˎ 。7
+                      other   flutter, react native, react        |、˜〵
+                      afk     music, drawing, cycling, hiking     じしˍ,)ノ
 ```
 
 <div align="center">
